@@ -11,7 +11,7 @@ inherit desktop xdg
 SNAP_ID="ZVlj0qw0GOFd5JgTfL8kk2Y5eIG1IpiH"
 SNAP_REV="${PV##*_p}"
 
-# QA-TEST: source image=gentoo/stage3:desktop@sha256:88ea9336c900219b0d783b36fbe391a43d47d7ea7a9e3e78b66f8d4f31ed8547
+# QA-TEST: source image=gentoo/stage3:desktop@sha256:4ebeb124f2ab16223c7831e75a86295bc35cc61614bc8105f6138dc4e3c668c0
 # Thanks to Blix Inc., author of BlueMail (https://bluemail.me).
 DESCRIPTION="Universal email and calendar client"
 HOMEPAGE="https://bluemail.me"
