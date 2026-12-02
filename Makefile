@@ -40,7 +40,7 @@ RENOVATE_CONFIG ?= renovate.json5
 # fileMatch -> managerFilePatterns rename means an unpinned npx can validate a
 # stale cached major and disagree with CI's fresh install). Tracks the renovate
 # the Mend app runs; Renovate moves it to each new major (see renovate.json5).
-RENOVATE_PKG ?= renovate@44
+RENOVATE_PKG ?= renovate@45
 
 # Lint only files git would track (tracked + untracked, minus gitignored), so
 # scratch/working files (e.g. under .scratch/, *-steps.md — CLAUDE.md rules 7-9)
