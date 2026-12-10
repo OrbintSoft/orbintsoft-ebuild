@@ -6,7 +6,7 @@ EAPI=8
 
 inherit meson
 
-# QA-TEST: binpkg-respect-use image=gentoo/stage3:desktop@sha256:4ebeb124f2ab16223c7831e75a86295bc35cc61614bc8105f6138dc4e3c668c0
+# QA-TEST: binpkg-respect-use image=gentoo/stage3:desktop@sha256:698d0c697543f24e10e28282f8d0325e95f16160cc41e7f32ef9dee77dc0685a
 # Thanks to cboxdoerfer, author of FSearch (https://github.com/cboxdoerfer/fsearch).
 DESCRIPTION="A fast file search utility for Unix-like systems"
 HOMEPAGE="https://github.com/cboxdoerfer/fsearch"
