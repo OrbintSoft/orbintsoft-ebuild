@@ -17,7 +17,7 @@ else
 	CLAUDE_TAG="v${PV}"
 fi
 
-# QA-TEST: binpkg-respect-use image=gentoo/stage3:desktop@sha256:ecafe01706501b7d157504d478e0f35142ffe3aac77670d1e2fbe54f550da74d
+# QA-TEST: binpkg-respect-use image=gentoo/stage3:desktop@sha256:53667e8cfc1b80a0fbe13415ef29abef309e07d5ba157888f01b3ce6a194f3c2
 # Thanks to Anthropic for Claude Desktop and to patrickjaja for the Linux
 # repackage (https://github.com/patrickjaja/claude-desktop-extra).
 DESCRIPTION="Claude AI Desktop application (unofficial Linux repackage)"
