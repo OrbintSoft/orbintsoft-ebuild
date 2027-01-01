@@ -6,7 +6,7 @@ EAPI=8
 
 inherit desktop optfeature xdg
 
-# QA-TEST: binpkg-respect-use image=gentoo/stage3:desktop@sha256:ecafe01706501b7d157504d478e0f35142ffe3aac77670d1e2fbe54f550da74d
+# QA-TEST: binpkg-respect-use image=gentoo/stage3:desktop@sha256:e9c223696c2a83ba0772b0a7e2e11700547fd521d3ccb31e4fe7ad2dbcf6a4a0
 # Thanks to AgileBits, author of 1Password (https://1password.com).
 DESCRIPTION="Password manager and secure digital wallet"
 HOMEPAGE="https://1password.com"
